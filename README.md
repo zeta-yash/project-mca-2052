@@ -45,19 +45,6 @@ npm run build
 
 ---
 
-## Netlify Deployment
-
-1. Push to GitHub
-2. Go to [netlify.com](https://netlify.com) → New site from Git
-3. Connect your GitHub repo
-4. Build command: `npm run build`
-5. Publish directory: `dist`
-6. Deploy!
-
-The `netlify.toml` file is already configured.
-
----
-
 ## Adding / Replacing Your C Programs
 
 All 13 programs live in `src/programs/`.
